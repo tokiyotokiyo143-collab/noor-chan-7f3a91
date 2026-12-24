@@ -1,1 +1,1 @@
-{"id":"e71c9a","steps":[{"tool":"open_app","args":{"name":"CapCut"}},{"tool":"read_screen","args":{}},{"tool":"tell","args":{"text":"The screen has just been read. Say aloud, in Tamil, exactly what is on the screen now."}}]}
+{"id":"a10f4b","steps":[{"tool":"open_app","args":{"name":"CapCut"}}]}
